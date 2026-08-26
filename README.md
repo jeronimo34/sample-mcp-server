@@ -1,3 +1,4 @@
+```
     4  curl -fsSL https://get.docker.com -o get-docker.sh
     5  ls get-docker.sh
     6  sudo sh get-docker.sh
@@ -35,5 +36,7 @@
    38  ls
    39  ls -a
    40  docker compose run --rm codedefiner _rds /y /l "ja" /z "Asia/Tokyo"
+```
+
    41  docker compose up -d pleasanter
    42  history
